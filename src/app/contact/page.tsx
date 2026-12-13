@@ -21,7 +21,7 @@ import {
 
 const CONTACT_EMAIL = "eli4707273@gmail.com";
 const GITHUB_URL = "https://github.com/mehmoodulhaqq";
-const FIVERR_URL = "https://www.fiverr.com/sellers/mehmoodulhaq22";
+const FIVERR_URL = "https://www.fiverr.com/mehmoodulhaq22";
 
 const contactMethods = [
   {

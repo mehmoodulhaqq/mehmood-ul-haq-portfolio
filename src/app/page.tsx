@@ -743,7 +743,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://www.fiverr.com/sellers/mehmoodulhaq22"
+                href="https://www.fiverr.com/mehmoodulhaq22"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-2 rounded-full border border-white/50 bg-white/10 px-5 py-3.5 text-xs font-bold !text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/20 sm:gap-3 sm:px-7 sm:py-4 sm:text-sm"

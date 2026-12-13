@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 const CONTACT_EMAIL = "eli4707273@gmail.com";
-const FIVERR_URL = "https://www.fiverr.com/sellers/mehmoodulhaq22";
+const FIVERR_URL = "https://www.fiverr.com/mehmoodulhaq22";
 
 const services = [
   {

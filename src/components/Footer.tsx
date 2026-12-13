@@ -75,7 +75,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.fiverr.com/sellers/mehmoodulhaq22"
+                href="https://www.fiverr.com/mehmoodulhaq22"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Fiverr profile"
